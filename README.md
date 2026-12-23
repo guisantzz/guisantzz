@@ -11,7 +11,7 @@
 
 ###  Linguagens e Ferramentas
 
-[![My Skills](https://skillicons.dev/icons?i=cs,net,angular,ts,nodejs,js,mongodb,ai)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,net,angular,ts,nodejs,js,mongodb)](https://skillicons.dev)
 
 
 ---
