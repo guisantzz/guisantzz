@@ -1,15 +1,17 @@
 #  Guilherme Santos
 
-### `Desenvolvedor Fullstack | C# · .NET · Angular · TypeScript`
+### `Desenvolvedor Fullstack`
 
-- Experiência de desenvolvimento com C# e Angular
-- Ciência da Computação 6/8
+- Desenvolvedor fullstack no **Banco Safra**, em sistemas de investimentos, como Renda Variável, e fluxos de conformidade regulatória
+- Entrego funcionalidades de ponta a ponta com Angular, C#/.NET e Node.js
+- Uso IA no dia a dia para gerar, revisar e documentar código
+- Ciência da Computação na Cruzeiro do Sul, 6º semestre
 
 ---
 
 ###  Linguagens e Ferramentas
 
-[![My Skills](https://skillicons.dev/icons?i=cs,net,angular,ts,js,mysql,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,net,angular,ts,nodejs,js,mongodb,ai)](https://skillicons.dev)
 
 
 ---
