@@ -1,6 +1,6 @@
 #  Guilherme Santos
 
-### `Desenvolvedor de Software`
+### `Desenvolvedor Fullstack | C# · .NET · Angular · TypeScript`
 
 - Experiência de desenvolvimento com C# e Angular
 - Ciência da Computação 6/8
